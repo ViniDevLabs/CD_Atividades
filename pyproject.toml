@@ -1,0 +1,20 @@
+[project]
+name = "repositorio-atividades"
+version = "0.1.0"
+description = "Atividades práticas de IMD1151 - Ciências de Dados (Unidade 02)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel",
+    "jupyter",
+    "matplotlib",
+    "nbconvert",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "scipy",
+    "seaborn",
+    "statsmodels",
+    "umap-learn",
+]
