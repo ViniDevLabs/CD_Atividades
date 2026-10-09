@@ -11,12 +11,21 @@ Repositório individual com as atividades práticas da segunda unidade da discip
 CD_Atividades/
 ├── README.md
 ├── pyproject.toml
-└── uv.lock
+├── uv.lock
+├── dados/
+│   └── imoveis_sao_paulo.csv
+└── Unidade_02/
+    └── Aula_06/
+        └── exercicio_aula06.ipynb
 ```
 
 ## Sumário das aulas (Unidade 02)
 
-As aulas e exercícios práticos da Unidade 02 serão adicionados abaixo conforme o avanço da disciplina.
+| Aula | Tema | Notebook |
+|---|---|---|
+| Aula 06 | Imputação e normalização de dados (`imoveis_sao_paulo`) | [Unidade_02/Aula_06/exercicio_aula06.ipynb](Unidade_02/Aula_06/exercicio_aula06.ipynb) |
+
+Cada notebook reúne o roteiro executado da aula, a interpretação logo após cada saída ou gráfico, as respostas das perguntas de revisão e os exercícios para casa.
 
 ## Como rodar os projetos
 
