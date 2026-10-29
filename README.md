@@ -24,8 +24,10 @@ CD_Atividades/
     │   └── exercicio_aula06.ipynb
     ├── Aula_07/
     │   └── exercicio_aula07.ipynb
-    └── Aula_08/
-        └── exercicio_aula08.ipynb
+    ├── Aula_08/
+    │   └── exercicio_aula08.ipynb
+    └── Aula_09/
+        └── exercicio_aula09.ipynb
 ```
 
 ## Sumário das aulas (Unidade 02)
@@ -35,6 +37,7 @@ CD_Atividades/
 | Aula 06 | Imputação e normalização de dados (`imoveis_sao_paulo`) | [Unidade_02/Aula_06/exercicio_aula06.ipynb](Unidade_02/Aula_06/exercicio_aula06.ipynb) |
 | Aula 07 | Estatística inferencial, permutação e teste *t* | [Unidade_02/Aula_07/exercicio_aula07.ipynb](Unidade_02/Aula_07/exercicio_aula07.ipynb) |
 | Aula 08 | Testes paramétricos (7 casos em 5 bases) | [Unidade_02/Aula_08/exercicio_aula08.ipynb](Unidade_02/Aula_08/exercicio_aula08.ipynb) |
+| Aula 09 | Testes não paramétricos (Mann-Whitney e Spearman) | [Unidade_02/Aula_09/exercicio_aula09.ipynb](Unidade_02/Aula_09/exercicio_aula09.ipynb) |
 
 Cada notebook reúne o roteiro executado da aula, a interpretação logo após cada saída ou gráfico, as respostas das perguntas de revisão e os exercícios para casa.
 
@@ -65,5 +68,5 @@ uv run jupyter lab
 Para executar um notebook direto pelo terminal:
 
 ```bash
-uv run jupyter nbconvert --to notebook --execute --inplace Unidade_02/Aula_08/exercicio_aula08.ipynb
+uv run jupyter nbconvert --to notebook --execute --inplace Unidade_02/Aula_09/exercicio_aula09.ipynb
 ```
