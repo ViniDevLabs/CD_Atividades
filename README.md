@@ -19,7 +19,11 @@ CD_Atividades/
 │   ├── mtcars.csv
 │   ├── penguins.csv
 │   ├── sleep.csv
-│   └── titanic.csv
+│   ├── titanic.csv
+│   └── tcga_brca/
+│       ├── brca_hvgs_log2.parquet
+│       ├── brca_pam50.csv
+│       └── dicionario_marcadores.json
 └── Unidade_02/
     ├── Aula_06/
     │   └── exercicio_aula06.ipynb
@@ -29,8 +33,10 @@ CD_Atividades/
     │   └── exercicio_aula08.ipynb
     ├── Aula_09/
     │   └── exercicio_aula09.ipynb
-    └── Aula_10/
-        └── exercicio_aula10.ipynb
+    ├── Aula_10/
+    │   └── exercicio_aula10.ipynb
+    └── Aula_11/
+        └── exercicio_aula11.ipynb
 ```
 
 ## Sumário das aulas (Unidade 02)
@@ -42,6 +48,7 @@ CD_Atividades/
 | Aula 08 | Testes paramétricos (7 casos em 5 bases) | [Unidade_02/Aula_08/exercicio_aula08.ipynb](Unidade_02/Aula_08/exercicio_aula08.ipynb) |
 | Aula 09 | Testes não paramétricos (Mann-Whitney e Spearman) | [Unidade_02/Aula_09/exercicio_aula09.ipynb](Unidade_02/Aula_09/exercicio_aula09.ipynb) |
 | Aula 10 | Regressão linear simples e múltipla (`california_housing`) | [Unidade_02/Aula_10/exercicio_aula10.ipynb](Unidade_02/Aula_10/exercicio_aula10.ipynb) |
+| Aula 11 | Aprendizado não supervisionado e *pseudo-labeling* (`tcga_brca`) | [Unidade_02/Aula_11/exercicio_aula11.ipynb](Unidade_02/Aula_11/exercicio_aula11.ipynb) |
 
 Cada notebook reúne o roteiro executado da aula, a interpretação logo após cada saída ou gráfico, as respostas das perguntas de revisão e os exercícios para casa.
 
@@ -72,5 +79,5 @@ uv run jupyter lab
 Para executar um notebook direto pelo terminal:
 
 ```bash
-uv run jupyter nbconvert --to notebook --execute --inplace Unidade_02/Aula_10/exercicio_aula10.ipynb
+uv run jupyter nbconvert --to notebook --execute --inplace Unidade_02/Aula_11/exercicio_aula11.ipynb
 ```
